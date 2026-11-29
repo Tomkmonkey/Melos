@@ -16,3 +16,6 @@ third_party/KuGouMusicApi/node_modules/
 .idea/
 *.iml
 *.swp
+
+# Agent
+.workbuddy
