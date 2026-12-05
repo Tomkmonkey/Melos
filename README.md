@@ -123,7 +123,6 @@ PWA 安装与 Service Worker 需要 HTTPS（`localhost` 除外）。公网部署
 ## 更新
 
 ```bash
-cd Melos
 git pull
 docker compose -f docker-compose.web.yml up -d --build
 ```
